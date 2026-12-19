@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/best-flight-game-20261219-1200/iAm-182/skyline-courier-flight/reward.svg)](https://make.fun/c/best-flight-game-20261219-1200)
 
 An original browser flight game built for the make.fun bounty
-[Make the best flight game](https://make.fun/c/best-flight-game-20261219-1200).
+[Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200)
+([competition page](https://make.fun/c/best-flight-game-20261219-1200)).
 
 Fly a courier aeroplane over a five-island archipelago: thread eight sky
 rings, drop a clinic crate on Palm Cay, grease a precision landing onto
